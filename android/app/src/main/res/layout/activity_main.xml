@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:layout_width="54dp"
+                android:layout_height="54dp"
+                android:src="@drawable/ic_launcher_foreground"
+                android:background="@drawable/ic_launcher_background"
+                android:contentDescription="أيقونة التطبيق" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Khaled Phone Connect"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="اربط هاتفك بكمبيوتر Windows 11 عبر Wi-Fi"
+                    android:textColor="#B0C4D8"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- بطاقة الاتصال عبر Wi-Fi -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:elevation="4dp"
+            android:layout_marginTop="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="الاتصال عبر Wi-Fi"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#1565C0" />
+
+            <TextView
+                android:id="@+id/txtWifiStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="جارٍ البحث عن الأجهزة..."
+                android:textSize="12sp"
+                android:textColor="#455A64"
+                android:layout_marginTop="4dp" />
+
+            <ListView
+                android:id="@+id/listPcs"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="6dp" />
+
+            <Button
+                android:id="@+id/btnPair"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/btn_secondary"
+                android:textColor="#FFFFFF"
+                android:text="ربط بالجهاز المحدد (موافقة + رمز تحقق)" />
+        </LinearLayout>
+
+        <!-- البطاقة الأساسية: عرض الهاتف على الكمبيوتر -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:elevation="4dp"
+            android:layout_marginTop="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="عرض شاشة الهاتف على الكمبيوتر (الوظيفة الأساسية)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#0D47A1" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="بث مباشر حقيقي لشاشة الهاتف داخل نافذة الكمبيوتر، مع اكتشاف تلقائي وإعادة اتصال."
+                android:textSize="12sp"
+                android:textColor="#546E7A"
+                android:layout_marginTop="4dp" />
+
+            <Button
+                android:id="@+id/btnStreamToPc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/btn_primary"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:text="بدء عرض شاشة الهاتف على الكمبيوتر" />
+
+            <Button
+                android:id="@+id/btnStopStream"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/btn_secondary"
+                android:textColor="#FFFFFF"
+                android:text="إيقاف البث وفصل العرض" />
+        </LinearLayout>
+
+        <!-- بطاقة التحكم بالهاتف من الكمبيوتر -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:elevation="4dp"
+            android:layout_marginTop="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="التحكم بالهاتف من الكمبيوتر"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#1565C0" />
+
+            <TextView
+                android:id="@+id/txtAccStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="..."
+                android:textSize="12sp"
+                android:textColor="#546E7A"
+                android:layout_marginTop="4dp" />
+
+            <Button
+                android:id="@+id/btnAccSettings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/btn_secondary"
+                android:textColor="#FFFFFF"
+                android:text="فتح إعدادات إمكانية الوصول" />
+        </LinearLayout>
+
+        <!-- بطاقة عرض الكمبيوتر على الهاتف -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:elevation="4dp"
+            android:layout_marginTop="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="عرض شاشة الكمبيوتر على الهاتف (مشاهدة فقط)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#1565C0" />
+
+            <Button
+                android:id="@+id/btnPcView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/btn_secondary"
+                android:textColor="#FFFFFF"
+                android:text="بدء مشاهدة شاشة الكمبيوتر" />
+        </LinearLayout>
+
+        <!-- بطاقة Bluetooth -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:elevation="4dp"
+            android:layout_marginTop="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="الاتصال عبر Bluetooth"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#1565C0" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bluetooth يُستخدم للإقران والتعريف بالأجهزة فقط — بث الشاشة والتحكم يتم عبر Wi-Fi لأن Bluetooth لا يتحمل بث الفيديو المباشر."
+                android:textSize="12sp"
+                android:textColor="#546E7A"
+                android:layout_marginTop="4dp" />
+
+            <Button
+                android:id="@+id/btnBluetooth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/btn_secondary"
+                android:textColor="#FFFFFF"
+                android:text="فتح إعدادات Bluetooth" />
+        </LinearLayout>
+
+        <!-- بطاقة المالك -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/card_bg"
+            android:elevation="4dp"
+            android:layout_marginTop="14dp">
+
+            <ImageView
+                android:id="@+id/imgOwner"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/owner"
+                android:scaleType="centerCrop"
+                android:contentDescription="صورة المالك" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="المهندس خالد سلمان"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#263238" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="متخصص في هندسة حلول الذكاء الاصطناعي"
+                    android:textSize="11sp"
+                    android:textColor="#607D8B" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="© 2027 Khaled Salman"
+                    android:textSize="11sp"
+                    android:textColor="#78909C" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <Button
+                android:id="@+id/btnOwner"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/btn_secondary"
+                android:textColor="#FFFFFF"
+                android:text="المالك" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2027 Khaled Salman - جميع الحقوق محفوظة"
+            android:textColor="#7E93A8"
+            android:textSize="11sp"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="10dp" />
+    </LinearLayout>
+</ScrollView>
